@@ -45,8 +45,9 @@ function OperationsView() {
     {
       title: t("healthTitle"),
       desc: t("healthDesc"),
-      img: "/images/health control.jpeg",
+      img: "/images/health-control.jpeg",
       icon: HeartPulse,
+      imgClass: "object-[center_60%]",
     },
     {
       title: t("briefingTitle"),
@@ -57,8 +58,9 @@ function OperationsView() {
     {
       title: t("gpsTitle"),
       desc: t("gpsDesc"),
-      img: null,
+      img: "/images/monitoring-gps.jpeg",
       icon: Radio,
+      imgClass: "object-[center_45%]",
     },
   ];
 
@@ -92,7 +94,7 @@ function OperationsView() {
                         alt={step.title}
                         fill
                         sizes="(max-width: 768px) 100vw, 50vw"
-                        className="object-cover"
+                        className={`object-cover ${step.imgClass || "object-center"}`}
                       />
                     </div>
                   ) : (

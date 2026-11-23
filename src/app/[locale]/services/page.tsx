@@ -69,66 +69,111 @@ function ServicesView() {
             <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
               {/* Milk Run */}
               <ScrollReveal direction="up" delay={0.1}>
-                <div className="h-full rounded-2xl border border-slate-200 bg-white p-6 shadow-sm flex flex-col justify-between">
+                <div className="h-full rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm flex flex-col justify-between">
                   <div>
-                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-suryatama-navy-50 text-suryatama-navy-500 mb-4">
-                      <Truck className="h-6 w-6" />
+                    <div className="relative aspect-[4/5] w-full bg-slate-50 border-b border-slate-100 p-3">
+                      <Image
+                        src="/images/skema-milk-run.jpeg"
+                        alt={t("milkRunTitle")}
+                        fill
+                        sizes="(max-width: 768px) 100vw, 33vw"
+                        className="object-contain p-2"
+                      />
                     </div>
-                    <h4 className="text-lg font-bold text-slate-900 font-heading">
-                      {t("milkRunTitle")}
-                    </h4>
-                    <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-                      {t("milkRunDesc")}
-                    </p>
+                    <div className="p-6">
+                      <div className="flex items-center gap-2.5 mb-3">
+                        <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-suryatama-navy-50 text-suryatama-navy-500">
+                          <Truck className="h-5 w-5" />
+                        </div>
+                        <h4 className="text-lg font-bold text-slate-900 font-heading">
+                          {t("milkRunTitle")}
+                        </h4>
+                      </div>
+                      <p className="text-sm text-slate-600 leading-relaxed">
+                        {t("milkRunDesc")}
+                      </p>
+                    </div>
                   </div>
-                  <div className="mt-6 pt-4 border-t border-slate-100">
-                    <p className="text-xs font-semibold text-suryatama-navy-500">
-                      {t("milkRunClients")}
-                    </p>
+                  <div className="px-6 pb-6">
+                    <div className="pt-4 border-t border-slate-100">
+                      <p className="text-xs font-semibold text-suryatama-navy-500">
+                        {t("milkRunClients")}
+                      </p>
+                    </div>
                   </div>
                 </div>
               </ScrollReveal>
 
               {/* Direct */}
               <ScrollReveal direction="up" delay={0.2}>
-                <div className="h-full rounded-2xl border border-slate-200 bg-white p-6 shadow-sm flex flex-col justify-between">
+                <div className="h-full rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm flex flex-col justify-between">
                   <div>
-                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-suryatama-navy-50 text-suryatama-navy-500 mb-4">
-                      <ArrowRight className="h-6 w-6" />
+                    <div className="relative aspect-[4/5] w-full bg-slate-50 border-b border-slate-100 p-3">
+                      <Image
+                        src="/images/skema-direct.jpeg"
+                        alt={t("directTitle")}
+                        fill
+                        sizes="(max-width: 768px) 100vw, 33vw"
+                        className="object-contain p-2"
+                      />
                     </div>
-                    <h4 className="text-lg font-bold text-slate-900 font-heading">
-                      {t("directTitle")}
-                    </h4>
-                    <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-                      {t("directDesc")}
-                    </p>
+                    <div className="p-6">
+                      <div className="flex items-center gap-2.5 mb-3">
+                        <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-suryatama-navy-50 text-suryatama-navy-500">
+                          <ArrowRight className="h-5 w-5" />
+                        </div>
+                        <h4 className="text-lg font-bold text-slate-900 font-heading">
+                          {t("directTitle")}
+                        </h4>
+                      </div>
+                      <p className="text-sm text-slate-600 leading-relaxed">
+                        {t("directDesc")}
+                      </p>
+                    </div>
                   </div>
-                  <div className="mt-6 pt-4 border-t border-slate-100">
-                    <p className="text-xs font-semibold text-suryatama-navy-500">
-                      {t("directClients")}
-                    </p>
+                  <div className="px-6 pb-6">
+                    <div className="pt-4 border-t border-slate-100">
+                      <p className="text-xs font-semibold text-suryatama-navy-500">
+                        {t("directClients")}
+                      </p>
+                    </div>
                   </div>
                 </div>
               </ScrollReveal>
 
               {/* On Site */}
               <ScrollReveal direction="up" delay={0.3}>
-                <div className="h-full rounded-2xl border border-slate-200 bg-white p-6 shadow-sm flex flex-col justify-between">
+                <div className="h-full rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm flex flex-col justify-between">
                   <div>
-                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-suryatama-navy-50 text-suryatama-navy-500 mb-4">
-                      <CheckCircle2 className="h-6 w-6" />
+                    <div className="relative aspect-[4/5] w-full bg-slate-50 border-b border-slate-100 p-3">
+                      <Image
+                        src="/images/skema-on-site.jpeg"
+                        alt={t("onSiteTitle")}
+                        fill
+                        sizes="(max-width: 768px) 100vw, 33vw"
+                        className="object-contain p-2"
+                      />
                     </div>
-                    <h4 className="text-lg font-bold text-slate-900 font-heading">
-                      {t("onSiteTitle")}
-                    </h4>
-                    <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-                      {t("onSiteDesc")}
-                    </p>
+                    <div className="p-6">
+                      <div className="flex items-center gap-2.5 mb-3">
+                        <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-suryatama-navy-50 text-suryatama-navy-500">
+                          <CheckCircle2 className="h-5 w-5" />
+                        </div>
+                        <h4 className="text-lg font-bold text-slate-900 font-heading">
+                          {t("onSiteTitle")}
+                        </h4>
+                      </div>
+                      <p className="text-sm text-slate-600 leading-relaxed">
+                        {t("onSiteDesc")}
+                      </p>
+                    </div>
                   </div>
-                  <div className="mt-6 pt-4 border-t border-slate-100">
-                    <p className="text-xs font-semibold text-suryatama-navy-500">
-                      {t("onSiteClients")}
-                    </p>
+                  <div className="px-6 pb-6">
+                    <div className="pt-4 border-t border-slate-100">
+                      <p className="text-xs font-semibold text-suryatama-navy-500">
+                        {t("onSiteClients")}
+                      </p>
+                    </div>
                   </div>
                 </div>
               </ScrollReveal>
@@ -178,7 +223,7 @@ function ServicesView() {
                     </div>
                     <div className="mt-6 pt-4 border-t border-slate-200">
                       <span className="inline-block rounded-full bg-red-100 px-3 py-1 text-xs font-bold uppercase text-red-800">
-                        SECOM Security Certified
+                        {t("securityBadge")}
                       </span>
                     </div>
                   </div>
